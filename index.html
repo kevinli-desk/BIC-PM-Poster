@@ -13,7 +13,7 @@
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,sans-serif}
 a{color:var(--acc)}
 h1,h2,h3{font-family:"Source Serif 4",Georgia,serif}
-.w{max-width:960px;margin:0 auto;padding:0 16px}
+.w{max-width:1200px;margin:0 auto;padding:0 16px}
 .top{border-bottom:1px solid var(--line);background:var(--paper)}
 .top .w{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:12px;padding-bottom:12px;font-size:.85rem;color:var(--mut)}
 nav a{color:var(--mut);text-decoration:none;margin-left:18px}nav a:hover{color:var(--acc)}
@@ -32,7 +32,7 @@ h3{font-size:1.2rem;margin:0 0 8px;font-weight:600}
 .prog td,.grade td,.dates td{padding:11px 12px 11px 0;border-top:1px solid var(--line);vertical-align:top}
 .prog td:first-child{width:72px;font-variant-numeric:tabular-nums;color:var(--acc);font-weight:600}
 .grade td:last-child{text-align:right;font-weight:600;color:var(--acc);padding-right:0}
-.posters{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px}
+.posters{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
 .posters>div{padding:14px 0;border-top:1px solid var(--line);display:flex;gap:14px}
 .posters .id{flex:none;font:600 .8rem Inter,sans-serif;color:var(--acc);background:var(--soft);border-radius:4px;padding:2px 0;height:fit-content;margin-top:4px;width:40px;text-align:center}
 .posters h3{margin:0;font-size:1.1rem}
@@ -50,6 +50,7 @@ ul.clean{margin:0;padding-left:20px}ul.clean li{margin:4px 0}
 .mut{color:var(--mut);font-size:.9rem}
 .gap{margin-top:28px}
 footer{padding:32px 0 48px;color:var(--mut);font-size:.85rem}
+@media (max-width:1000px){.posters{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:760px){.two,.posters{grid-template-columns:1fr}.two{gap:32px}nav{display:none}.hero{padding:44px 0 40px}.dates td:first-child{width:auto;white-space:normal}}
 </style>
 </head>
